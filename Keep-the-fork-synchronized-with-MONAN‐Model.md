@@ -23,20 +23,27 @@ If changes from the upstream repository generate conflicts, GitHub will prompt y
 
 ## 2. Git command line
 
-**2.1.**
+**2.1. Adicionando o MONAN-Model como upstream**
 
-**2.2.**
+git remote add upstream https://github.com/monanadmin/MONAN-Model.git
 
-**2.3.**
+**2.2. Trazer as branches do repositório remoto upstream**
+
+git fetch upstream
+
+**2.3. Fazer o merge com base no upstream**
+
+git checkout main
+
+git merge upstream/main
+
+A sincronização do fork só atualiza a cópia local do repositório. Para atualizar a bifurcação no GitHub.com, você precisa fazer push das alterações.
+
+Se o branch local tiver commits exclusivos, poderá ser necessário resolver conflitos. 
 
 
-
-# Referências
+## Referências
 
 [1] Sincronizar uma bifurcação - https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork?platform=linux
 
-
-
-
-
-
+[2] Hacks do Github - Mantendo repositório forkado sincronizado com o original  - https://dev.to/jhonywalkeer/hacks-do-github-mantendo-repositorio-forkado-sincronizado-com-o-original-3p1p
