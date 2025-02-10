@@ -18,7 +18,7 @@ Below are two methods to maintain this synchronization.
 
 ![image](https://github.com/user-attachments/assets/a0219810-22a5-4065-afe9-fc72f09749ed)
 
-If changes from the upstream repository generate conflicts, GitHub will prompt you to create a pull request to resolve the conflicts. [1]
+If changes from the upstream repository generate conflicts, GitHub will prompt you to create a pull request to resolve the conflicts.
 
 
 ## 2. Git command line
