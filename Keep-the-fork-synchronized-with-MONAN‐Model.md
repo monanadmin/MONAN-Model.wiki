@@ -4,25 +4,30 @@ As the Pull Request must be made to the "develop" branch, this branch must alway
 
 Below are three methods to maintain this synchronization.
 
-# 1. GitHub Web
+## 1. GitHub Web
 
-1. Go to your fork and click on "sync fork"
+**1.1. Go to your fork and click on "sync fork"**
 
 ![image](https://github.com/user-attachments/assets/9f4b40c0-fce3-45c3-9bbd-eafe9c8f9434)
 
-2. You will have two options: 'compare' or 'update branch'.
+**1.2. You will have two options: 'compare' or 'update branch'.**
 
 ![image](https://github.com/user-attachments/assets/15cc241d-3c32-47ce-ab76-ff1dc099f3b3)
 
-3. After update the "main" branch  switch to the "develop" branch and update it too.
+**1.3. After update the "main" branch  switch to the "develop" branch and update it too.**
 
 ![image](https://github.com/user-attachments/assets/a0219810-22a5-4065-afe9-fc72f09749ed)
 
 If changes from the upstream repository generate conflicts, GitHub will prompt you to create a pull request to resolve the conflicts. [1]
 
 
-# 2. Git command line
+## 2. Git command line
 
+**2.1.**
+
+**2.2.**
+
+**2.3.**
 
 
 
