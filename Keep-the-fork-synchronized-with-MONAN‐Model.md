@@ -25,6 +25,8 @@ If changes from the upstream repository generate conflicts, GitHub will prompt y
 
 **2.1. Adding MONAN-Model as upstream**
 
+In the terminal/folder of your fork.
+
 `$ git remote add upstream https://github.com/monanadmin/MONAN-Model.git`
 
 **2.2. Bring branches from the upstream remote repository**
