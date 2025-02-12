@@ -39,7 +39,7 @@ In the terminal/folder of your fork.
 
 `$ git merge upstream/develop`
 
-Fork sync only updates the local copy of the repository. To update the fork on GitHub, you need to push the changes (`$ git push`).
+Fork sync only updates the local copy of the repository. To update the fork on GitHub, you need to push the changes (`$ git push origin`).
 
 If the local branch has unique commits, conflicts may need to be resolved.
 
@@ -78,7 +78,7 @@ done
 
 `$ git push origin --all`
 
-**Note:** Pay attention to the automatic method in relation to merge conflicts
+**Note:** Pay attention to the automatic method in relation to possible merge conflicts.
 
 ## References
 
