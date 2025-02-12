@@ -65,7 +65,7 @@ Switched to a new branch 'release/1.2.0-rc'
 
 **2.7 To update all branches automatically**
 
-    2.7.1. Create a shell script:
+  2.7.1. Create a shell script:
 
 ```shell
 for branch in $(git branch -r | grep upstream/ | sed 's|upstream/||'); do
@@ -74,7 +74,7 @@ for branch in $(git branch -r | grep upstream/ | sed 's|upstream/||'); do
 done
 ```
 
-    2.7.2. Run the push command
+  2.7.2. Run the push command
 
 `$ git push origin --all`
 
