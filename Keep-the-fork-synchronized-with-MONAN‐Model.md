@@ -35,13 +35,14 @@ In the terminal/folder of your fork.
 
 **2.3. Merge from upstream**
 
-`$ git checkout develop`
+`$ git checkout --track origin/develop`
 
 `$ git merge upstream/develop`
 
-Fork sync only updates the local copy of the repository. To update the fork on GitHub, you need to push the changes.
+Fork sync only updates the local copy of the repository. To update the fork on GitHub, you need to push the changes (`$ git push`).
 
 If the local branch has unique commits, conflicts may need to be resolved.
+
 
 
 ## References
