@@ -68,7 +68,6 @@ Switched to a new branch 'release/1.2.0-rc'
     2.7.1. Create a shell script:
 
 ```shell
-bash
 for branch in $(git branch -r | grep upstream/ | sed 's|upstream/||'); do
   git checkout $branch
   git merge upstream/$branch
