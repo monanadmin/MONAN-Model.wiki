@@ -50,8 +50,10 @@ If the local branch has unique commits, conflicts may need to be resolved.
 **2.5 If you want to insert a branch that only exists in the "Upstream" (MONAN-Model) for your Fork (Origin), the example is:**
 
 `$ git checkout release/1.2.0-rc`
-`Branch 'release/1.2.0-rc' set up to track remote branch 'release/1.2.0-rc' from 'upstream'.`
-`Switched to a new branch 'release/1.2.0-rc'`
+```shell
+Branch 'release/1.2.0-rc' set up to track remote branch 'release/1.2.0-rc' from 'upstream'.
+Switched to a new branch 'release/1.2.0-rc'
+```
 
 `$ git push origin release/1.2.0-rc`
 
@@ -65,11 +67,12 @@ If the local branch has unique commits, conflicts may need to be resolved.
 
 2.7.1. Create a shell script:
 
-`bash`
-`for branch in $(git branch -r | grep upstream/ | sed 's|upstream/||'); do`
-  `git checkout $branch`
-  `git merge upstream/$branch`
-`done`
+```shell
+for branch in $(git branch -r | grep upstream/ | sed 's|upstream/||'); do
+  git checkout $branch
+  git merge upstream/$branch
+done
+```
 
 **2.7.2. Run the push command**
 
