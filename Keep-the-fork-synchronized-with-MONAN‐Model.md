@@ -85,3 +85,5 @@ done
 [1] Sincronizar uma bifurcação - https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork?platform=linux
 
 [2] Hacks do Github - Mantendo repositório forkado sincronizado com o original  - https://dev.to/jhonywalkeer/hacks-do-github-mantendo-repositorio-forkado-sincronizado-com-o-original-3p1p
+
+[3] Keeping your fork in sync - https://github.com/MPAS-Dev/MPAS-Model/wiki/Keeping-your-fork-in-sync
