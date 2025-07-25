@@ -4,7 +4,7 @@ As the Pull Request must be made to the "develop" branch, this branch must alway
 
 Below are **two** methods to maintain this synchronization.
 
-## 1. GitHub Web
+## 1. Method: GitHub Web
 
 **1.1. Go to your fork and click on "sync fork"**
 
@@ -18,10 +18,11 @@ Below are **two** methods to maintain this synchronization.
 
 ![image](https://github.com/user-attachments/assets/a0219810-22a5-4065-afe9-fc72f09749ed)
 
-If changes from the upstream repository generate conflicts, GitHub will prompt you to create a pull request to resolve the conflicts.
+> [!NOTE]
+> If changes from the upstream repository generate conflicts, GitHub will prompt you to create a pull request to resolve the conflicts.
 
 
-## 2. Git command line
+## 2. Method: Git Command Line
 
 **2.1. Adding MONAN-Model as upstream**
 
@@ -29,19 +30,26 @@ In the terminal/folder of your fork.
 
 `$ git remote add upstream https://github.com/monanadmin/MONAN-Model.git`
 
+This command add an additional remote repository called upstream to your Git project.
+
 **2.2. Bring branches from the upstream remote repository**
+
+This command downloads all updates from the upstream remote repository, without changing any files in your local project.
 
 `$ git fetch upstream`
 
 **2.3. Merge from upstream**
 
-`$ git checkout --track origin/develop`
+If you don't have the develop branch in your fork, run this command first: `$ git checkout --track origin/develop`
+
+If you have, run: `$ git checkout develop`
 
 `$ git merge upstream/develop`
 
-Fork sync only updates the local copy of the repository. To update the fork on GitHub, you need to push the changes (`$ git push origin`).
+> [!NOTE]
+> If the local branch has unique commits, conflicts may need to be resolved.
 
-If the local branch has unique commits, conflicts may need to be resolved.
+Fork sync only updates the local copy of the repository. To update the fork on GitHub, you need to push the changes, the command is: `$ git push origin`.
 
 **Others cases**
 
