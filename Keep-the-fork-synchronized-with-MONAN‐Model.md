@@ -30,13 +30,13 @@ In the terminal/folder of your fork.
 
 `$ git remote add upstream https://github.com/monanadmin/MONAN-Model.git`
 
-This command add an additional remote repository called upstream to your Git project.
+This command add an additional remote repository called 'upstream' to your Git project.
 
 **2.2. Bring branches from the upstream remote repository**
 
-This command downloads all updates from the upstream remote repository, without changing any files in your local project.
-
 `$ git fetch upstream`
+
+This command downloads all updates from the upstream remote repository, without changing any files in your local project.
 
 **2.3. Merge from upstream**
 
