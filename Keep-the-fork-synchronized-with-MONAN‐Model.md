@@ -42,7 +42,7 @@ This command downloads all updates from the upstream remote repository, without 
 
 If you don't have the develop branch in your fork, run this command first: `$ git checkout --track origin/develop`
 
-If you have, run: `$ git checkout develop`
+If you have it in your 'workdir', run: `$ git checkout develop`
 
 `$ git merge upstream/develop`
 
